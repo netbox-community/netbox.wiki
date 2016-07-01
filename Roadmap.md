@@ -15,3 +15,6 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#111](/digitalocean/netbox/issues/111) - Define discrete L2 zones per site to enforce VLAN uniqueness
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
+* [#129](/digitalocean/netbox/issues/129) - Implement custom fields for primary objects
+* [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
+
