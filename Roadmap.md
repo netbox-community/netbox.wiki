@@ -1,6 +1,24 @@
+# Upcoming Releases
+
+## v1.2
+
+* [#65](/digitalocean/netbox/issues/65) - LDAP authentication
+
+## v2.0
+
+* [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
+
+# Previous Releases
+
+## v1.1
+
+* [#91](/digitalocean/netbox/issues/91) - Support for child devices within a parent device
+* [#107](/digitalocean/netbox/issues/107) - Docker support
+* [#170](/digitalocean/netbox/issues/170) - Add MAC address field to interface
+
 # Planned Features
 
-The issues below have been accepted as part of NetBox's long-term development roadmap. They are listed in chronological order and not necessarily in order of priority.
+The issues below have been accepted as part of NetBox's long-term development roadmap, but have not yet been assigned a release milestone. They are listed in chronological order and not necessarily in order of priority.
 
 * [#16](/digitalocean/netbox/issues/16) - Multinenancy support
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
@@ -10,12 +28,8 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
-* [#65](/digitalocean/netbox/issues/65) - LDAP authentication
-* ~~[#91](/digitalocean/netbox/issues/91) - Support for child devices within a parent device~~
 * [#93](/digitalocean/netbox/issues/93) - Define primary IPs for both IPv4 and IPv6
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#111](/digitalocean/netbox/issues/111) - Define discrete L2 zones per site to enforce VLAN uniqueness
-* [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 * [#129](/digitalocean/netbox/issues/129) - Implement custom fields for primary objects
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
-
