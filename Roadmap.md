@@ -2,6 +2,7 @@
 
 ## v1.2
 
+* [#43](/digitalocean/netbox/issues/43) - Toggling of uniqueness within a VRF
 * [#65](/digitalocean/netbox/issues/65) - LDAP authentication
 
 ## v2.0
@@ -24,7 +25,6 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
 * [#36](/digitalocean/netbox/issues/36) - Reserved rack space
 * [#42](/digitalocean/netbox/issues/42) - Assign VLAN during prefix import
-* [#43](/digitalocean/netbox/issues/43) - Enable/disable overlapping IP resources per VRF
 * [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
