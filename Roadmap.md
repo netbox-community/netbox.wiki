@@ -2,7 +2,7 @@
 
 ## v1.2
 
-* [#43](/digitalocean/netbox/issues/43) - Toggling of uniqueness within a VRF
+* [#43](/digitalocean/netbox/issues/43) - Toggling of IP space uniqueness within a VRF
 * [#65](/digitalocean/netbox/issues/65) - LDAP authentication
 
 ## v2.0
