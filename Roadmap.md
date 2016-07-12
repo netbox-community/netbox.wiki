@@ -1,15 +1,22 @@
 # Upcoming Releases
 
-## v1.2
+## v1.3
 
+* [#42](/digitalocean/netbox/issues/42) - Assign VLAN during prefix import
 * [#43](/digitalocean/netbox/issues/43) - Toggling of IP space uniqueness within a VRF
-* [#65](/digitalocean/netbox/issues/65) - LDAP authentication
+* [#111](/digitalocean/netbox/issues/111) - Define discrete L2 zones per site to enforce VLAN uniqueness
 
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 
 # Previous Releases
+
+## v1.2
+
+* [#65](/digitalocean/netbox/issues/65) - LDAP authentication
+* [#73](/digitalocean/netbox/issues/73) - Optional persistent banner
+* [#93](/digitalocean/netbox/issues/93) - Define primary IPs for both IPv4 and IPv6
 
 ## v1.1
 
@@ -24,12 +31,9 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#16](/digitalocean/netbox/issues/16) - Multinenancy support
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
 * [#36](/digitalocean/netbox/issues/36) - Reserved rack space
-* [#42](/digitalocean/netbox/issues/42) - Assign VLAN during prefix import
 * [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
-* [#93](/digitalocean/netbox/issues/93) - Define primary IPs for both IPv4 and IPv6
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
-* [#111](/digitalocean/netbox/issues/111) - Define discrete L2 zones per site to enforce VLAN uniqueness
 * [#129](/digitalocean/netbox/issues/129) - Implement custom fields for primary objects
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
