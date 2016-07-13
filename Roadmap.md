@@ -5,6 +5,7 @@
 * [#42](/digitalocean/netbox/issues/42) - Assign VLAN during prefix import
 * [#43](/digitalocean/netbox/issues/43) - Toggling of IP space uniqueness within a VRF
 * [#111](/digitalocean/netbox/issues/111) - Define discrete L2 zones per site to enforce VLAN uniqueness
+* [#227](/digitalocean/netbox/issues/227) - Bulk import of child devices
 
 ## v2.0
 
