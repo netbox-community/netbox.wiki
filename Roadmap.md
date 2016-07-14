@@ -1,5 +1,9 @@
 # Upcoming Releases
 
+## v1.4
+
+* [#16](/digitalocean/netbox/issues/16) - Multinenancy support
+
 ## v1.3
 
 * [#42](/digitalocean/netbox/issues/42) - Assign VLAN during prefix import
@@ -29,7 +33,6 @@
 
 The issues below have been accepted as part of NetBox's long-term development roadmap, but have not yet been assigned a release milestone. They are listed in chronological order and not necessarily in order of priority.
 
-* [#16](/digitalocean/netbox/issues/16) - Multinenancy support
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
 * [#36](/digitalocean/netbox/issues/36) - Reserved rack space
 * [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
