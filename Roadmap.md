@@ -2,7 +2,7 @@
 
 ## v1.4
 
-* [#16](/digitalocean/netbox/issues/16) - Multitenenancy support
+* [#16](/digitalocean/netbox/issues/16) - Multitenancy support
 
 ## v1.3
 
