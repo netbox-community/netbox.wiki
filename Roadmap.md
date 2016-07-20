@@ -4,6 +4,16 @@
 
 * [#16](/digitalocean/netbox/issues/16) - Multitenancy support
 
+## v1.5
+
+* [#157](/digitalocean/netbox/issues/157) - Add manufacturer field to modules
+* [#180](/digitalocean/netbox/issues/180) - Rack types
+* [#241](/digitalocean/netbox/issues/241) - Rack roles
+
+## v1.6
+
+* [#129](/digitalocean/netbox/issues/129) - Custom fields for primary objects
+
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
@@ -39,5 +49,5 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
-* [#129](/digitalocean/netbox/issues/129) - Implement custom fields for primary objects
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
+* [#149](/digitalocean/netbox/issues/149) - Distinct up/down speeds for circuits
