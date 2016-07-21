@@ -4,8 +4,10 @@
 
 * Update `VERSION` in settings.py to reflect the number of the new release
 * Submit a PR to merge `develop` into `master`
+  * Title the PR "Release vX.Y.Z"
+  * Include a brief change log listing the features, improvements, and/or bugs addressed in the release
 * Merge PR once CI has finished successfully
-* Create a new release with a brief changelog
+* Create a new release
   * Create a new tag for the version number in the format `vX.Y.Z`
   * Name the release in the format `vX.Y.Z - YYYY-MM-DD`
 
