@@ -21,3 +21,7 @@
 
 * Update `requirements.txt` as appropriate
 * Perform a new install of the `develop` branch following [the current documentation](http://netbox.readthedocs.io/en/latest/)
+
+### Post-Release
+
+* Announce the new release in [the NetBox subreddit](https://www.reddit.com/r/netbox/)
