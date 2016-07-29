@@ -52,3 +52,4 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
 * [#149](/digitalocean/netbox/issues/149) - Distinct up/down speeds for circuits
+* [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
