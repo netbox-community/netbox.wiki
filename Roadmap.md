@@ -1,11 +1,8 @@
 # Upcoming Releases
 
-## v1.4
-
-* [#16](/digitalocean/netbox/issues/16) - Multitenancy support
-
 ## v1.5
 
+* [#149](/digitalocean/netbox/issues/149) - Distinct up/down speeds for circuits
 * [#157](/digitalocean/netbox/issues/157) - Add manufacturer field to modules
 * [#180](/digitalocean/netbox/issues/180) - Rack types
 * [#241](/digitalocean/netbox/issues/241) - Rack roles
@@ -19,6 +16,10 @@
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 
 # Previous Releases
+
+## v1.4
+
+* [#16](/digitalocean/netbox/issues/16) - Multitenancy support
 
 ## v1.3
 
@@ -51,5 +52,4 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
-* [#149](/digitalocean/netbox/issues/149) - Distinct up/down speeds for circuits
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
