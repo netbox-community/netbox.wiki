@@ -25,3 +25,4 @@
 ### Post-Release
 
 * Announce the new release in [the NetBox subreddit](https://www.reddit.com/r/netbox/)
+* Update the [roadmap](https://github.com/digitalocean/netbox/wiki/Roadmap)
