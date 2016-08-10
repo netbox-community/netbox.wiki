@@ -1,12 +1,5 @@
 # Upcoming Releases
 
-## v1.5
-
-* [#149](/digitalocean/netbox/issues/149) - Distinct up/down speeds for circuits
-* [#157](/digitalocean/netbox/issues/157) - Add manufacturer field to modules
-* [#180](/digitalocean/netbox/issues/180) - Rack types
-* [#241](/digitalocean/netbox/issues/241) - Rack roles
-
 ## v1.6
 
 * [#129](/digitalocean/netbox/issues/129) - Custom fields for primary objects
@@ -16,6 +9,13 @@
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 
 # Previous Releases
+
+## v1.5
+
+* [#149](/digitalocean/netbox/issues/149) - Distinct up/down speeds for circuits
+* [#157](/digitalocean/netbox/issues/157) - Add manufacturer field to modules
+* [#180](/digitalocean/netbox/issues/180) - Rack types
+* [#241](/digitalocean/netbox/issues/241) - Rack roles
 
 ## v1.4
 
