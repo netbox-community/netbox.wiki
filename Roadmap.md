@@ -56,3 +56,4 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
 * [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
 * [#421](/digitalocean/netbox/issues/421) - Add an asset tag field for devices
+* [#451](/digitalocean/netbox/issues/451) - Device type library
