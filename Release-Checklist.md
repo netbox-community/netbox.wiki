@@ -8,6 +8,7 @@
   * Include a brief change log listing the features, improvements, and/or bugs addressed in the release
 * Merge PR once CI has finished successfully
 * Create a new release
+  * **Select the MASTER branch**
   * Create a new tag for the version number in the format `vX.Y.Z`
   * Name the release in the format `vX.Y.Z - YYYY-MM-DD`
 
