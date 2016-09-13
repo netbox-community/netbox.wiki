@@ -1,14 +1,14 @@
 # Upcoming Releases
 
-## v1.6
-
-* [#129](/digitalocean/netbox/issues/129) - Custom fields for primary objects
-
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 
 # Previous Releases
+
+## v1.6
+
+* [#129](/digitalocean/netbox/issues/129) - Custom fields for primary objects
 
 ## v1.5
 
