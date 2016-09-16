@@ -4,7 +4,6 @@
 
 * [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
 * [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
-* [#527](/digitalocean/netbox/issues/527) - Bulk editing should support setting all non-required fields to "none"
 
 ## v2.0
 
