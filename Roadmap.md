@@ -1,5 +1,10 @@
 # Upcoming Releases
 
+## v1.7
+
+* [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
+* [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
+
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
@@ -49,10 +54,8 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
-* [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
-* [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
 * [#451](/digitalocean/netbox/issues/451) - Device type library
