@@ -2,6 +2,7 @@
 
 ### Pre-Release
 
+* Verify that the `develop` branch is completing CI successfully
 * Update `VERSION` in settings.py to reflect the number of the new release
 * Submit a PR to merge `develop` into `master`
   * Title the PR "Release vX.Y.Z"
