@@ -57,6 +57,7 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
+* [#122](/digitalocean/netbox/issues/142) - Hypervisors and virtual machines
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
 * [#451](/digitalocean/netbox/issues/451) - Device type library
