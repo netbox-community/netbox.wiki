@@ -3,7 +3,6 @@
 ## v1.7
 
 * [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
-* [#99](/digitalocean/netbox/issues/99) - Support for stacked devices
 * [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
 
 ## v2.0
