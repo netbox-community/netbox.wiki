@@ -4,6 +4,7 @@
 
 * [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
 * [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
+* [#191](/digitalocean/netbox/issues/191) - Support for racks numbered top-to-bottom
 
 ## v2.0
 
