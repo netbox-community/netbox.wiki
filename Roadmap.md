@@ -3,7 +3,6 @@
 ## v1.7
 
 * [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
-* [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
 * [#191](/digitalocean/netbox/issues/191) - Support for racks numbered top-to-bottom
 
 ## v2.0
@@ -60,4 +59,5 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#122](/digitalocean/netbox/issues/142) - Hypervisors and virtual machines
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
+* [#181](/digitalocean/netbox/issues/181) - Range expansion for IP address creation
 * [#451](/digitalocean/netbox/issues/451) - Device type library
