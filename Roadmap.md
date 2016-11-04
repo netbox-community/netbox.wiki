@@ -1,15 +1,15 @@
 # Upcoming Releases
 
-## v1.7
-
-* [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
-* [#191](/digitalocean/netbox/issues/191) - Support for racks numbered top-to-bottom
-
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 
 # Previous Releases
+
+## v1.7
+
+* [#87](/digitalocean/netbox/issues/87) - Add status field to IPAddress
+* [#191](/digitalocean/netbox/issues/191) - Support for racks numbered top-to-bottom
 
 ## v1.6
 
