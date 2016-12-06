@@ -16,6 +16,7 @@
 ### Post-Release
 
 * Update `VERSION` in settings.py to reflect the upcoming release (e.g. `1.2.3-dev`)
+* Announce the release on the [mailing list](https://groups.google.com/forum/#!forum/netbox-discuss)
 
 ## Minor Version Bumps
 
