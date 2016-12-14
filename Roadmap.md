@@ -1,5 +1,9 @@
 # Upcoming Releases
 
+## v1.8
+
+* [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
+
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
@@ -51,7 +55,6 @@ The issues below have been accepted as part of NetBox's long-term development ro
 
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
 * [#36](/digitalocean/netbox/issues/36) - Reserved rack space
-* [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
