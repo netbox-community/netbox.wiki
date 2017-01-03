@@ -1,15 +1,15 @@
 # Upcoming Releases
 
-## v1.8
-
-* [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
-* [#539](/digitalocean/netbox/issues/539) - L4 service tracking for devices
-
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 
 # Previous Releases
+
+## v1.8
+
+* [#49](/digitalocean/netbox/issues/49) - Extend circuits to connect a pair of sites/interfaces
+* [#539](/digitalocean/netbox/issues/539) - L4 service tracking for devices
 
 ## v1.7
 
