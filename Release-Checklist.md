@@ -24,7 +24,7 @@
 
 * Update the [roadmap](https://github.com/digitalocean/netbox/wiki/Roadmap)
 * Close out the release milestone
-* Update the list of IPAM application in [Wikipedia|https://en.wikipedia.org/wiki/IP_address_management]
+* Update the list of IPAM application in [Wikipedia](https://en.wikipedia.org/wiki/IP_address_management)
 
 ## All Releases
 
