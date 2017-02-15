@@ -2,6 +2,7 @@
 
 ## v1.9
 
+* [#36](/digitalocean/netbox/issues/36) - Reserved rack space
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#164](/digitalocean/netbox/issues/164) - Regions
 * [#198](/digitalocean/netbox/issues/198) - Devices not associated with a rack
@@ -61,7 +62,6 @@
 The issues below have been accepted as part of NetBox's long-term development roadmap, but have not yet been assigned a release milestone. They are listed in chronological order and not necessarily in order of priority.
 
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
-* [#36](/digitalocean/netbox/issues/36) - Reserved rack space
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
