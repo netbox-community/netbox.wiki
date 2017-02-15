@@ -1,5 +1,11 @@
 # Upcoming Releases
 
+## v1.9
+
+* [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
+* [#164](/digitalocean/netbox/issues/164) - Regions
+* [#198](/digitalocean/netbox/issues/198) - Devices not associated with a rack
+
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
@@ -58,7 +64,6 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#36](/digitalocean/netbox/issues/36) - Reserved rack space
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
-* [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
 * [#122](/digitalocean/netbox/issues/142) - Hypervisors and virtual machines
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
