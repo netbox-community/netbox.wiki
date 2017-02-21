@@ -6,6 +6,7 @@
 * [#105](/digitalocean/netbox/issues/105) - Group interfaces into a port-channel
 * [#164](/digitalocean/netbox/issues/164) - Regions
 * [#198](/digitalocean/netbox/issues/198) - Devices not associated with a rack
+* [#235](/digitalocean/netbox/issues/235) - Global VLANs
 
 ## v2.0
 
