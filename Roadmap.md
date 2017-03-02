@@ -1,5 +1,11 @@
 # Upcoming Releases
 
+## v2.0
+
+* [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
+
+# Previous Releases
+
 ## v1.9
 
 * [#36](/digitalocean/netbox/issues/36) - Reserved rack space
@@ -7,12 +13,6 @@
 * [#164](/digitalocean/netbox/issues/164) - Regions
 * [#198](/digitalocean/netbox/issues/198) - Devices not associated with a rack
 * [#235](/digitalocean/netbox/issues/235) - Global VLANs
-
-## v2.0
-
-* [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
-
-# Previous Releases
 
 ## v1.8
 
