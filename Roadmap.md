@@ -72,3 +72,4 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#152](/digitalocean/netbox/issues/152) - Support for attaching images to racks
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
 * [#451](/digitalocean/netbox/issues/451) - Device type library
+* [#578](/digitalocean/netbox/issues/578) - Multi-site topology maps
