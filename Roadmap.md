@@ -65,6 +65,7 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#20](/digitalocean/netbox/issues/20) - Physical cable plant tracking
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
+* [#81](/digitalocean/netbox/issues/81) - Webhooks
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
 * [#122](/digitalocean/netbox/issues/142) - Hypervisors and virtual machines
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
