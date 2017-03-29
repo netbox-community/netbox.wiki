@@ -3,6 +3,7 @@
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
+* [#159](/digitalocean/netbox/issues/159) - Global search
 
 # Previous Releases
 
