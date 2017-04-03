@@ -3,6 +3,7 @@
 ## v2.0
 
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
+* [#152](/digitalocean/netbox/issues/152) - Image attachments for sites, racks, and devices
 * [#159](/digitalocean/netbox/issues/159) - Global search
 
 # Previous Releases
@@ -70,7 +71,6 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
 * [#122](/digitalocean/netbox/issues/142) - Hypervisors and virtual machines
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
-* [#152](/digitalocean/netbox/issues/152) - Support for attaching images to racks
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
 * [#417](/digitalocean/netbox/issues/417) - Cable managers, blanking panels, etc.
 * [#451](/digitalocean/netbox/issues/451) - Device type library
