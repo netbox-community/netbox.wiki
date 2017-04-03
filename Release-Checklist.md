@@ -3,6 +3,7 @@
 ## Major Version Bumps
 
 * Squash all migrations from the previous major release (but leave the individual migrations intact)
+* Update all static CSS/JS libraries to their latest stable versions
 
 ## Minor Version Bumps
 
