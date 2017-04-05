@@ -74,4 +74,3 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
 * [#417](/digitalocean/netbox/issues/417) - Cable managers, blanking panels, etc.
 * [#451](/digitalocean/netbox/issues/451) - Device type library
-* [#578](/digitalocean/netbox/issues/578) - Multi-site topology maps
