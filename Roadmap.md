@@ -5,6 +5,7 @@
 * [#113](/digitalocean/netbox/issues/113) - Enable write operations via the API
 * [#152](/digitalocean/netbox/issues/152) - Image attachments for sites, racks, and devices
 * [#159](/digitalocean/netbox/issues/159) - Global search
+* [#951](/digitalocean/netbox/issues/951) - Side-by-side rack elevations
 
 # Previous Releases
 
