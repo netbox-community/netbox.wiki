@@ -69,8 +69,9 @@ The issues below have been accepted as part of NetBox's long-term development ro
 * [#51](/digitalocean/netbox/issues/51) - Support half-RU devices
 * [#54](/digitalocean/netbox/issues/54) - Track available power per rack
 * [#81](/digitalocean/netbox/issues/81) - Webhooks
-* [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
 * [#122](/digitalocean/netbox/issues/142) - Hypervisors and virtual machines
+* [#132](/digitalocean/netbox/issues/132) - Searchable, free-form tags
+* [#150](/digitalocean/netbox/issues/150) - Assignment of VLANs to interfaces
 * [#151](/digitalocean/netbox/issues/151) - Historical note keeping for devices, other models
 * [#166](/digitalocean/netbox/issues/166) - DNS record management
 * [#417](/digitalocean/netbox/issues/417) - Cable managers, blanking panels, etc.
