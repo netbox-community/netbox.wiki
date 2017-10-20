@@ -1,4 +1,5 @@
-* [NetBox Docs](http://netbox.readthedocs.io/en/stable/)
+### Documentation
+* [Read the Docs](http://netbox.readthedocs.io/en/stable/)
 
 ### Related Projects
 * [Django](https://www.djangoproject.com/)
