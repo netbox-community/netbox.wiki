@@ -54,7 +54,7 @@ All issues relating to the maintenance or extension of documentation are tracked
 
 ### Invalid
 
-Any issues not fitting one of the above classifications is considered invalid and will be closed.
+Any issue not fitting one of the above classifications is considered invalid and will be closed.
 
 ## Other Labels
 
