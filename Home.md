@@ -1,4 +1,4 @@
-**The [2018 NetBox User Survey](https://docs.google.com/forms/d/e/1FAIpQLSfa-nhyxHtXuHIaBy0zTw7yiU_Su81b1UlY3HW1t5oIz493Bg/viewform) is open!** Results will be published March 26th.
+**The [results of the 2018 NetBox User Survey](https://groups.google.com/forum/#!topic/netbox-discuss/tB-vjuJGCG4) have been published!**
 
 # Getting Help with NetBox
 
