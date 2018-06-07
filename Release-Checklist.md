@@ -24,7 +24,6 @@
 ## Minor Version Bumps
 
 * Close out the release milestone
-* Update the list of IPAM applications in [Wikipedia](https://en.wikipedia.org/wiki/IP_address_management)
 
 ## All Releases
 
