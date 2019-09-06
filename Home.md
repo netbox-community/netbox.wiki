@@ -8,4 +8,4 @@ The [mailing list](https://groups.google.com/forum/#!forum/netbox-discuss) is th
 
 For an immediate response, you can also try raising your question in the #netbox channel on [NetworkToCode's Slack](https://networktocode.slack.com/).
 
-If you'd like to file a bug report or feature request, please search the [list of open _and_ closed issues](https://github.com/digitalocean/netbox/issues?q=is%3Aissue) to see if it has already been opened. If not, please review our [contributing guidelines](https://github.com/digitalocean/netbox/blob/master/CONTRIBUTING.md) and the list of [frequently asked questions](Frequently-Asked-Questions) before opening a new issue.
+If you'd like to file a bug report or feature request, please search the [list of open _and_ closed issues](https://github.com/netbox-community/netbox/issues?q=is%3Aissue) to see if it has already been opened. If not, please review our [contributing guidelines](https://github.com/netbox-community/netbox/blob/master/CONTRIBUTING.md) and the list of [frequently asked questions](Frequently-Asked-Questions) before opening a new issue.
