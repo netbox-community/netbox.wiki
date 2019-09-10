@@ -1,4 +1,4 @@
-**The [results of the 2018 NetBox User Survey](https://groups.google.com/forum/#!topic/netbox-discuss/tB-vjuJGCG4) have been published!**
+**The [results of the 2019 NetBox User Survey](https://groups.google.com/forum/#!topic/netbox-discuss/ROHnoYET0XQ) have been published!**
 
 # Getting Help with NetBox
 
