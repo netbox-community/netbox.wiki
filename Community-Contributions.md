@@ -8,7 +8,7 @@ This page lists contributions from people in the NetBox community that, while no
 
 ## Ansible
 
-* [netbox-as-ansible-inventory](https://github.com/AAbouZaid/netbox-as-ansible-inventory) - A dynamic inventory script for NetBox
+* [netbox-as-ansible-inventory](https://github.com/AAbouZaid/netbox-as-ansible-inventory) - A dynamic inventory script for NetBox by [@AAbouZaid](https://github.com/AAbouZaid)
 
 ## Miscellaneous
 
