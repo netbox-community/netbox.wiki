@@ -1,5 +1,3 @@
-**The [results of the 2019 NetBox User Survey](https://groups.google.com/forum/#!topic/netbox-discuss/ROHnoYET0XQ) have been published!**
-
 # Getting Help with NetBox
 
 The official NetBox documentation is hosted on [ReadTheDocs](http://netbox.readthedocs.io/en/stable/).
