@@ -6,7 +6,11 @@ This page lists contributions from people in the NetBox community that, while no
 * [Vagrant deployment](https://github.com/ryanmerolle/netbox-vagrant) (via [@ryanmerolle](https://github.com/ryanmerolle))
 * [Kubernetes deployment](https://github.com/CENGN/netbox-kubernetes) (via [@CENGN](https://github.com/CENGN))
 * [Ansible role](https://github.com/lae/ansible-role-netbox) (via [@lae](https://github.com/lae))
-* [SaltStack forumla](https://github.com/Ali-Yazdani/netbox-formula) (via [@Ali-Yazdani](https://github.com/Ali-Yazdani))
+* [SaltStack formula](https://github.com/Ali-Yazdani/netbox-formula) (via [@Ali-Yazdani](https://github.com/Ali-Yazdani))
+
+### systemd Alternatives
+
+* [supervisor](https://github.com/pobk/netbox-supervisord) (via [@pobk](https://github.com/pobk))
 
 ## SDK
 
