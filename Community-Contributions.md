@@ -5,8 +5,12 @@ This page lists contributions from people in the NetBox community that, while no
 * [Docker container](https://github.com/netbox-community/netbox-docker) (via [@cimnine](https://github.com/cimnine))
 * [Vagrant deployment](https://github.com/ryanmerolle/netbox-vagrant) (via [@ryanmerolle](https://github.com/ryanmerolle))
 * [Kubernetes deployment](https://github.com/CENGN/netbox-kubernetes) (via [@CENGN](https://github.com/CENGN))
+
+### Automated Provisioning
+
 * [Ansible role](https://github.com/lae/ansible-role-netbox) (via [@lae](https://github.com/lae))
 * [SaltStack formula](https://github.com/Ali-Yazdani/netbox-formula) (via [@Ali-Yazdani](https://github.com/Ali-Yazdani))
+* [SaltStack formula](https://github.com/joni1993/netbox-formula) (via [@jonni1993](https://github.com/joni1993))
 
 ### systemd Alternatives
 
