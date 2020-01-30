@@ -1,6 +1,6 @@
 * [ProgrammingError Exception Following a Recent Upgrade](#programmingerror-exception-following-a-recent-upgrade)
 * [502 Bad Gateway Error When Calling NAPALM API](#502-bad-gateway-error-when-calling-napalm-api)
-* [Rack Elevations Do Not Display](#rack-elevations-do-not-display-v2.7)
+* [Rack Elevations Do Not Display](#rack-elevations-do-not-display-v27)
 
 ## ProgrammingError Exception Following a Recent Upgrade
 
