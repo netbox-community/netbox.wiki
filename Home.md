@@ -14,3 +14,4 @@ If you'd like to file a bug report or feature request, please search the [list o
 * [John Anderson](https://github.com/lampwins)
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Keiichi Kobayashi](https://github.com/kobayashi)
+* [Sander Steffann](https://github.com/steffann)
