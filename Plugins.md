@@ -9,7 +9,7 @@ Plugins are supported on NetBox v2.8 and later.  As of v2.8, plugins are conside
 
 # Getting Featured
 
-If you want you plugin listed on this page, add the topic [netbox-plugin](https://github.com/topics/netbox-plugin) to your repository.  We will get around to adding it shortly.
+If you want you plugin listed on this page, add the topic [netbox-plugin](https://github.com/topics/netbox-plugin) to your repository.  That will highlight the plugin to the NetBox maintainers, and we will get around to adding your plugin to this page.
 
 # Plugin Support
 
