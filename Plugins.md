@@ -21,7 +21,7 @@ Each plugin is not maintained by the NetBox core and are in varying states.  Ple
 * [NetBox Onboarding plugin](https://github.com/networktocode/ntc-netbox-plugin-onboarding) - A plugin for NetBox to easily onboard new devices.
 * [Netbox Plugin for SSO using SAML2](https://github.com/jeremyschulman/netbox-plugin-auth-saml2) - This repository provides a Netbox plugin that can be used to integrate with a SAML SSO system, such as Okta.
 * [Netbox Topology Views Plugin](https://github.com/mattieserver/netbox-topology-views) - A netbox plugin that draws topology views
-* [NetBox Virtual Circuit Plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - 
+* [NetBox Virtual Circuit Plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - A plugin for NetBox that supports Virtual Circuit management.
 * [NextBox UI Plugin](https://github.com/iDebugAll/nextbox-ui-plugin) - A topology visualization plugin for Netbox powered by NextUI Toolkit
 * [Palo Alto Networks firewall/Panorama NetBox plugin](https://github.com/rodvand/netbox-paloalto) - NetBox plugin for listing firewall rules (from a Palo Alto Networks firewall/Panorama) associated with a NetBox object.
 * [vCenter integration plugin for NetBox](https://github.com/sjm-steffann/netbox-vcenter) - This plugin shows live data from vCenter clusters in NetBox, making it easier for administrators to make sure that reality reflects what is documented in NetBox.
