@@ -2,7 +2,7 @@
 
 The official NetBox documentation is hosted on [ReadTheDocs](http://netbox.readthedocs.io/en/stable/).
 
-The [mailing list](https://groups.google.com/forum/#!forum/netbox-discuss) is the best forum for help with installing and using NetBox. All NetBox users are encouraged to join.
+The [mailing list](https://groups.google.com/g/netbox-discuss) is the best forum for help with installing and using NetBox. All NetBox users are encouraged to join.
 
 For an immediate response, you can also try raising your question in the #netbox channel on [NetworkToCode's Slack](https://networktocode.slack.com/).
 
