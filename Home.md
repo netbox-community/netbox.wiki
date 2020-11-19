@@ -13,5 +13,4 @@ If you'd like to file a bug report or feature request, please search the [list o
 * [Jeremy Stretch](https://github.com/jeremystretch)
 * [John Anderson](https://github.com/lampwins)
 * [Daniel Sheppard](https://github.com/dansheps)
-* [Sander Steffann](https://github.com/steffann)
 * [Ryan Merolle](https://github.com/ryanmerolle)
