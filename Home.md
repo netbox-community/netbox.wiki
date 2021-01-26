@@ -11,6 +11,5 @@ If you'd like to file a bug report or feature request, please search the [list o
 ### Maintainers
 
 * [Jeremy Stretch](https://github.com/jeremystretch)
-* [John Anderson](https://github.com/lampwins)
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Ryan Merolle](https://github.com/ryanmerolle)
