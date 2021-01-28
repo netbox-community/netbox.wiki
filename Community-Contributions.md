@@ -5,6 +5,7 @@ This page lists contributions from people in the NetBox community that, while no
 * [Docker container](https://github.com/netbox-community/netbox-docker) (via [@cimnine](https://github.com/cimnine))
 * [Vagrant deployment](https://github.com/ryanmerolle/netbox-vagrant) (via [@ryanmerolle](https://github.com/ryanmerolle))
 * [Kubernetes deployment](https://github.com/CENGN/netbox-kubernetes) (via [@CENGN](https://github.com/CENGN))
+* [DigitalOcean Marketplace app](https://marketplace.digitalocean.com/apps/netbox) (via [@NetVerity](https://github.com/NetVerity))
 * [Caddy HTTP server configuration](https://tenou.de/netbox-caddy-http-server-setup/) (via [@ThisIsTenou](https://github.com/ThisIsTenou))
 
 ### Automated Provisioning
