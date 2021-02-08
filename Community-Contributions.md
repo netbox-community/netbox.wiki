@@ -11,6 +11,7 @@ This page lists contributions from people in the NetBox community that, while no
 ### Automated Provisioning
 
 * [Ansible role](https://github.com/lae/ansible-role-netbox) (via [@lae](https://github.com/lae))
+* [Ansible role](https://github.com/debops/debops) (via [@debops](https://github.com/debops))
 * [SaltStack formula](https://github.com/Ali-Yazdani/netbox-formula) (via [@Ali-Yazdani](https://github.com/Ali-Yazdani))
 * [SaltStack formula](https://github.com/joni1993/netbox-formula) (via [@jonni1993](https://github.com/joni1993))
 
