@@ -31,5 +31,6 @@ This page lists contributions from people in the NetBox community that, while no
 
 ## Miscellaneous
 
+* [Demo data](https://github.com/netbox-community/netbox-demo-data)
 * [Kubernetes Helm chart](https://github.com/bootc/netbox-chart) by [@bootc](https://github.com/bootc)
 * [Load testing script](https://github.com/jjmanzer/netbox-loadtest) by [@jjmanzer](https://github.com/jjmanzer)
