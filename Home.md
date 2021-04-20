@@ -11,3 +11,4 @@ If you'd like to file a bug report or feature request, please search the [list o
 * [Jeremy Stretch](https://github.com/jeremystretch)
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Ryan Merolle](https://github.com/ryanmerolle)
+* [Matt Love](https://github.com/checktheroads)
