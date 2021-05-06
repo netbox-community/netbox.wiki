@@ -6,5 +6,5 @@
   * This meeting provides opportunity to present and discuss pressing topics
   * Need to give some more thought to accommodating far spread time zones (e.g. Eastern Europe vs US Pacific time)
   * Meetings are held as virtual audio/video conferences.
-* Official channels for communication include GitHub issues/PRs, the netbox-discuss mailing list, and #netbox on the NetworkToCode public Slack
+* Official channels for communication include GitHub issues/PRs, the netbox-discuss mailing list, and #netbox on the [NetDev Community Slack](https://join.slack.com/t/netdev-community/shared_invite/zt-mtts8g0n-Sm6Wutn62q_M4OdsaIycrQ)
 * Maintainers with no substantial recorded activity in 60 days will be removed from the project
