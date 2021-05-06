@@ -6,9 +6,13 @@
 
 If you'd like to file a bug report or feature request, please search the [list of open _and_ closed issues](https://github.com/netbox-community/netbox/issues?q=is%3Aissue) to see if it has already been opened. If not, please review our [contributing guidelines](https://github.com/netbox-community/netbox/blob/master/CONTRIBUTING.md) and the list of [frequently asked questions](Frequently-Asked-Questions) before opening a new issue.
 
-### Maintainers
+## Maintainers
 
 * [Jeremy Stretch](https://github.com/jeremystretch)
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Ryan Merolle](https://github.com/ryanmerolle)
 * [Matt Love](https://github.com/checktheroads)
+
+## Sponsors
+
+[[[images/sponsors/ns1.png|NS1]]](https://ns1.com/)
