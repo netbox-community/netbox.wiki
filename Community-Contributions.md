@@ -1,5 +1,7 @@
 This page lists contributions from people in the NetBox community that, while not directly part of NetBox, enrich its functionality.
 
+Looking for plugins? Try searching GitHub for [projects tagged with `netbox-plugin`](https://github.com/topics/netbox-plugin)!
+
 ## Alternative Installations
 
 * [Docker container](https://github.com/netbox-community/netbox-docker) (via [@cimnine](https://github.com/cimnine))
