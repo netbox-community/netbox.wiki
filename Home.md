@@ -15,5 +15,6 @@ If you'd like to file a bug report or feature request, please search the [list o
 
 ## Sponsors
 
+[[[images/sponsors/digitalocean.png|DigitalOcean]]](https://try.digitalocean.com/developer-cloud) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [[[images/sponsors/ns1.png|NS1]]](https://ns1.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [[[images/sponsors/stellar.png|Stellar Technologies]]](https://stellar.tech/)
