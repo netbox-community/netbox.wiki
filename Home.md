@@ -19,7 +19,8 @@ If you'd like to file a bug report or feature request, please search the [list o
 
 [[[images/sponsors/digitalocean.png|DigitalOcean]]](https://try.digitalocean.com/developer-cloud) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [[[images/sponsors/equinix.png|Equinix Metal]]](https://metal.equinix.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[[[images/sponsors/ns1.png|NS1]]](https://ns1.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+[[[images/sponsors/ns1.png|NS1]]](https://ns1.com/) <br />
+
 [[[images/sponsors/stellar.png|Stellar Technologies]]](https://stellar.tech/)
 
 </div>
