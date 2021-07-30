@@ -2,18 +2,19 @@ This page lists contributions from people in the NetBox community that, while no
 
 ## Plugins
 
-* [netbox-topology-views](https://github.com/mattieserver/netbox-topology-views) - Draws topology views 
-* [netbox-qrcode](https://github.com/k01ek/netbox-qrcode) - Generate QR codes
-* [ntmap](https://github.com/den-it/ntmap) - Network topology map using NetBox as a data source 
-* [nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin) - A topology visualization plugin powered by the NextUI Toolkit
-* [netbox-virtual-circuit-plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - Supports virtual circuit management
-* [netbox-plugin-config-officer](https://github.com/artyomovs/netbox-plugin-config-officer) - Stores configuration diffs and checks templates compliance
 * [axians-netbox-plugin-pdu](https://github.com/minitriga/axians-netbox-plugin-pdu) - Get PDU information
-* [netbox-nagios](https://github.com/hudson-trading/netbox-nagios) - Show Nagios host and service status in NetBox on the device page
 * [netbox_capirca_plugin](https://github.com/991jo/netbox_capirca_plugin) - Manage ACLs and Firewall rules with capirca inside NetBox
-* []()
-* []()
-* []()
+* [netbox-nagios](https://github.com/hudson-trading/netbox-nagios) - Show Nagios host and service status in NetBox on the device page
+* [netbox-plugin-config-officer](https://github.com/artyomovs/netbox-plugin-config-officer) - Stores configuration diffs and checks templates compliance
+* [netbox-plugin-interface-sync](https://github.com/drygdryg/netbox-plugin-interface-sync) - Compare and synchronize interfaces between devices and device types
+* [netbox-qrcode](https://github.com/k01ek/netbox-qrcode) - Generate QR codes
+* [netbox-software-manager](https://github.com/alsigna/netbox-software-manager) - Manage Cisco IOS & XE software
+* [netbox-topology-views](https://github.com/mattieserver/netbox-topology-views) - Draws topology views
+* [netbox-virtual-circuit-plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - Supports virtual circuit management
+* [nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin) - A topology visualization plugin powered by the NextUI Toolkit
+* [ntmap](https://github.com/den-it/ntmap) - Network topology map using NetBox as a data source 
+
+(You can also find plugins by searching for the [netbox-plugin](https://github.com/topics/netbox-plugin) topic on GitHub.)
 
 ## Alternative Installations
 
