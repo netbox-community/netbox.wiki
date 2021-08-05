@@ -1,0 +1,9 @@
+### Wordmark
+
+The proper name for this product in text is **NetBox**, with the N and B both capitalized, and no space between "Net" and "Box".
+
+### Logo
+
+SVG versions of the NetBox logo and standalone graphic are provided below.
+
+TODO
