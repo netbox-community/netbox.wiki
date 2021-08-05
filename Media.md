@@ -6,6 +6,6 @@ The proper name for this product in text is **NetBox**, with the N and B both ca
 
 SVG versions of the NetBox logo and icon are provided below.
 
-[[images/logos/netbox_logo.svg]]
+<img src="../images/logos/netbox_logo.svg" height="150"><br>
 
-[[images/logos/netbox_icon.svg]]
+<img src="../images/logos/netbox_icon.svg" height="150">
