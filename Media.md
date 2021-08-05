@@ -4,6 +4,8 @@ The proper name for this product in text is **NetBox**, with the N and B both ca
 
 ### Logo
 
-SVG versions of the NetBox logo and standalone graphic are provided below.
+SVG versions of the NetBox logo and icon are provided below.
 
-TODO
+[[images/logos/netbox_logo.svg]]
+
+[[images/logos/netbox_icon.svg]]
