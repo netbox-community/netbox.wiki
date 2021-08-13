@@ -28,6 +28,7 @@ This page lists contributions from people in the NetBox community that, while no
 * [Kubernetes deployment](https://github.com/CENGN/netbox-kubernetes) (via [@CENGN](https://github.com/CENGN))
 * [DigitalOcean Marketplace app](https://marketplace.digitalocean.com/apps/netbox) (via [@NetVerity](https://github.com/NetVerity))
 * [Caddy HTTP server configuration](https://tenou.de/netbox-caddy-http-server-setup/) (via [@ThisIsTenou](https://github.com/ThisIsTenou))
+* [Terraform for AWS](https://github.com/phillhocking/netbox-aws) (via [@phillhocking](https://github.com/phillhocking))
 
 ### Automated Provisioning
 
