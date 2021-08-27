@@ -6,6 +6,8 @@
 
 If you'd like to file a bug report or feature request, please search the [list of open _and_ closed issues](https://github.com/netbox-community/netbox/issues?q=is%3Aissue) to see if it has already been opened. If not, please review our [contributing guidelines](https://github.com/netbox-community/netbox/blob/master/CONTRIBUTING.md) and the list of [frequently asked questions](Frequently-Asked-Questions) before opening a new issue.
 
+Interested in contributing to NetBox? Check out one of Jeremy Stretch's [live coding sessions](https://www.youtube.com/channel/UCyTz3NglyCnIAhvEgat41sQ) to get an inside look at how we work on NetBox bug reports and feature requests.
+
 ## Maintainers
 
 * [Jeremy Stretch](https://github.com/jeremystretch)
