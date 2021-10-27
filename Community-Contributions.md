@@ -13,6 +13,7 @@ This page lists contributions from people in the NetBox community that, while no
 * [netbox-plugin-interface-sync](https://github.com/drygdryg/netbox-plugin-interface-sync) - Compare and synchronize interfaces between devices and device types
 * [netbox-qrcode](https://github.com/k01ek/netbox-qrcode) - Generate QR codes
 * [netbox-software-manager](https://github.com/alsigna/netbox-software-manager) - Manage Cisco IOS & XE software
+* [netbox-sync](https://github.com/bb-Ricardo/netbox-sync) - Sync vCenter objects into NetBox
 * [netbox-topology-views](https://github.com/mattieserver/netbox-topology-views) - Draws topology views
 * [netbox-virtual-circuit-plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - Supports virtual circuit management
 * [nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin) - A topology visualization plugin powered by the NextUI Toolkit
