@@ -5,7 +5,6 @@ This page lists contributions from people in the NetBox community that, while no
 * [axians-netbox-plugin-pdu](https://github.com/minitriga/axians-netbox-plugin-pdu) - Get PDU information
 * [ciscodnacnetbox](https://github.com/robertcsapo/ciscodnacnetbox) - Cisco DNA Center Integration with NetBox
 * [netbox-bgp](https://github.com/k01ek/netbox-bgp) - Document BGP objects
-* [netbox_capirca_plugin](https://github.com/991jo/netbox_capirca_plugin) - Manage ACLs and Firewall rules with capirca inside NetBox
 * [netbox-nagios](https://github.com/hudson-trading/netbox-nagios) - Show Nagios host and service status in NetBox on the device page
 * [netbox-paloalto](https://github.com/rodvand/netbox-paloalto) - List firewall rules associated with a NetBox object
 * [netbox-plugin-auth-saml2](https://github.com/jeremyschulman/netbox-plugin-auth-saml2) - SSO authentication using SAML2
@@ -16,6 +15,8 @@ This page lists contributions from people in the NetBox community that, while no
 * [netbox-sync](https://github.com/bb-Ricardo/netbox-sync) - Sync vCenter objects into NetBox
 * [netbox-topology-views](https://github.com/mattieserver/netbox-topology-views) - Draws topology views
 * [netbox-virtual-circuit-plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - Supports virtual circuit management
+* [netbox_capirca_plugin](https://github.com/991jo/netbox_capirca_plugin) - Manage ACLs and Firewall rules with capirca inside NetBox
+* [netbox_ipcalculator](https://github.com/PieterL75/netbox_ipcalculator) - Embedded IP calculator
 * [nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin) - A topology visualization plugin powered by the NextUI Toolkit
 * [ntmap](https://github.com/den-it/ntmap) - Network topology map using NetBox as a data source
 * [phonebox_plugin](https://github.com/iDebugAll/phonebox_plugin) - Manage telephone numbers
