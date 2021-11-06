@@ -32,20 +32,20 @@ This page lists contributions from people in the NetBox community that, while no
 * [Caddy HTTP server configuration](https://tenou.de/netbox-caddy-http-server-setup/) (via [@ThisIsTenou](https://github.com/ThisIsTenou))
 * [Terraform for AWS](https://github.com/phillhocking/netbox-aws) (via [@phillhocking](https://github.com/phillhocking))
 
-### Automated Provisioning
+### systemd Alternatives
+
+* [supervisor](https://github.com/pobk/netbox-supervisord) (via [@pobk](https://github.com/pobk))
+
+## Automated Provisioning
 
 * [Ansible role](https://github.com/lae/ansible-role-netbox) (via [@lae](https://github.com/lae))
 * [Ansible role](https://github.com/debops/debops) (via [@debops](https://github.com/debops))
 * [SaltStack formula](https://github.com/Ali-Yazdani/netbox-formula) (via [@Ali-Yazdani](https://github.com/Ali-Yazdani))
 * [SaltStack formula](https://github.com/joni1993/netbox-formula) (via [@jonni1993](https://github.com/joni1993))
 
-### Migration from Other Tools
+## Migration from Other Tools
 
 * [racktables2netbox](https://github.com/ITJamie/racktables2netbox) (via [@ITJamie](https://github.com/ITJamie))
-
-### systemd Alternatives
-
-* [supervisor](https://github.com/pobk/netbox-supervisord) (via [@pobk](https://github.com/pobk))
 
 ## SDK
 
