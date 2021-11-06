@@ -39,6 +39,10 @@ This page lists contributions from people in the NetBox community that, while no
 * [SaltStack formula](https://github.com/Ali-Yazdani/netbox-formula) (via [@Ali-Yazdani](https://github.com/Ali-Yazdani))
 * [SaltStack formula](https://github.com/joni1993/netbox-formula) (via [@jonni1993](https://github.com/joni1993))
 
+### Migration from Other Tools
+
+* [racktables2netbox](https://github.com/ITJamie/racktables2netbox) (via [@ITJamie](https://github.com/ITJamie))
+
 ### systemd Alternatives
 
 * [supervisor](https://github.com/pobk/netbox-supervisord) (via [@pobk](https://github.com/pobk))
