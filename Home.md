@@ -15,7 +15,7 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 * [Jeremy Stretch](https://github.com/jeremystretch)
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Ryan Merolle](https://github.com/ryanmerolle)
-* [Matt Love](https://github.com/checktheroads)
+* [Matt Love](https://github.com/thatmattlove)
 
 ## Sponsors
 
