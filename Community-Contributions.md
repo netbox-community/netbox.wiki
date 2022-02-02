@@ -14,6 +14,7 @@ This page lists contributions from people in the NetBox community that, while no
 * [netbox-software-manager](https://github.com/alsigna/netbox-software-manager) - Manage Cisco IOS & XE software
 * [netbox-sync](https://github.com/bb-Ricardo/netbox-sync) - Sync vCenter objects into NetBox
 * [netbox-topology-views](https://github.com/mattieserver/netbox-topology-views) - Draws topology views
+* [netbox-vault-secrets](https://github.com/ffddorf/netbox-vault-secrets) - Hashicorp Vault integration
 * [netbox-virtual-circuit-plugin](https://github.com/vapor-ware/netbox-virtual-circuit-plugin) - Supports virtual circuit management
 * [netbox_capirca_plugin](https://github.com/991jo/netbox_capirca_plugin) - Manage ACLs and Firewall rules with capirca inside NetBox
 * [netbox_ipcalculator](https://github.com/PieterL75/netbox_ipcalculator) - Embedded IP calculator
