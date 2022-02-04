@@ -24,6 +24,8 @@ This page lists contributions from people in the NetBox community that, while no
 
 (You can also find plugins by searching for the [netbox-plugin](https://github.com/topics/netbox-plugin) topic on GitHub.)
 
+For those interested in developing a plugin, check out [`netbox-plugin-skeleton`](https://github.com/k01ek/netbox-plugin-skeleton) by [@k01ek](https://github.com/k01ek).
+
 ## Alternative Installations
 
 * [Docker container](https://github.com/netbox-community/netbox-docker) (via [@cimnine](https://github.com/cimnine))
