@@ -3,7 +3,7 @@ This page lists contributions from people in the NetBox community that, while no
 ## Plugins
 
 * [Plugin Development Tutorial](https://github.com/netbox-community/netbox-plugin-tutorial)
-* [NetBox plugin skeleton](https://github.com/k01ek/netbox-plugin-skeleton) (via [@k01ek](https://github.com/k01ek))
+* [netbox-plugin-skeleton](https://github.com/k01ek/netbox-plugin-skeleton) (via [@k01ek](https://github.com/k01ek))
 
 For a list of plugins, please see the [Plugins page](./Plugins).
 
