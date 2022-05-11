@@ -16,6 +16,7 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Ryan Merolle](https://github.com/ryanmerolle)
 * [Matt Love](https://github.com/thatmattlove)
+* [Simon Toft](https://github.com/kkthxbye-code)
 
 ## Sponsors
 
@@ -25,6 +26,6 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 [[[images/sponsors/equinix.png|Equinix Metal]]](https://metal.equinix.com/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [[[images/sponsors/ns1.png|NS1]]](https://ns1.com/) <br />
 
-[[[images/sponsors/stellar.png|Stellar Technologies]]](https://stellar.tech/)
+[[[images/sponsors/sentry.png|Sentry]]](https://sentry.io/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [[[images/sponsors/stellar.png|Stellar Technologies]]](https://stellar.tech/)
 
 </div>
