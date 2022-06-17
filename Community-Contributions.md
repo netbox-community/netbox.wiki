@@ -37,9 +37,10 @@ For a list of plugins, please see the [Plugins page](./Plugins).
 * [netbox-client-ruby](https://github.com/ninech/netbox-client-ruby) - A Ruby API client library
 * [powerbox](https://github.com/BatmanAMA/powerbox) - A PowerShell library
 
-## Ansible
+## Integrations
 
 * [netbox-as-ansible-inventory](https://github.com/AAbouZaid/netbox-as-ansible-inventory) - A dynamic inventory script for NetBox by [@AAbouZaid](https://github.com/AAbouZaid)
+* [ipfabric-netbox](https://github.com/milanzapletal/ipfabric-netbox)
 
 ## Miscellaneous
 
