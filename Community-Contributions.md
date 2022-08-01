@@ -40,6 +40,7 @@ For a list of plugins, please see the [Plugins page](./Plugins).
 ## Integrations
 
 * [netbox-as-ansible-inventory](https://github.com/AAbouZaid/netbox-as-ansible-inventory) - A dynamic inventory script for NetBox by [@AAbouZaid](https://github.com/AAbouZaid)
+* [netbox2netshot](https://github.com/scaleway/netbox2netshot) - Synchronization with Netshot
 * [ipfabric-netbox](https://github.com/milanzapletal/ipfabric-netbox)
 
 ## Miscellaneous
