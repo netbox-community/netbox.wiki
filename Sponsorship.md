@@ -57,7 +57,7 @@ The NetBox maintainers team reserves the right to decline sponsorship from any e
 
 # Getting Started
 
-If you’d like to become a NetBox sponsor, please contact [Jeremy Stretch](https://github.com/jeremystretch), the project’s lead maintainer. We’d love to know what drew you to the project, and what avenue of sponsorship you’re interested in.
+If you’d like to become a NetBox sponsor, please begin by completing this [sponsorship inquiry form](https://forms.gle/61zvUsuTHEfxDWPAA). We’d love to know what drew you to the project, and what avenue of sponsorship you’re interested in.
 
 Accepted sponsors will be asked to supply the following items for publishing:
 
