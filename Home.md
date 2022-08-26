@@ -10,12 +10,18 @@ If you'd like to file a bug report or feature request, please search the [list o
 
 Want to help make NetBox even better? There are plenty of ways to [get involved](Getting-Involved), even if you don't know how to code. We'd love to have you!
 
-## Maintainers
+## NetBox Team
+
+### Maintainers
 
 * [Jeremy Stretch](https://github.com/jeremystretch)
 * [Daniel Sheppard](https://github.com/dansheps)
-* [Ryan Merolle](https://github.com/ryanmerolle)
 * [Simon Toft](https://github.com/kkthxbye-code)
+* [Arthur Hanson](https://github.com/arthanson)
+
+### Community Managers
+
+* [Ryan Merolle](https://github.com/ryanmerolle)
 
 ## Sponsors
 
