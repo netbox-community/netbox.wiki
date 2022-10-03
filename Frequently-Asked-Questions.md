@@ -1,5 +1,6 @@
 * [Why Doesn't NetBox Scan for IPs?](#why-doesnt-netbox-scan-for-ips)
 * [Why Does NetBox Require Every IP to Have a Mask?](#why-does-netbox-require-every-ip-to-have-a-mask)
+* [Is There a Maximum Number of Objects I can Define?](#is-there-a-maximum-number-of-objects-i-can-define)
 * [Why Can't I Connect a Virtual Circuit to an Interface?](#why-cant-i-connect-a-virtual-circuit-to-an-interface)
 * [How Can I Add New Interface Types?](#how-can-i-add-new-interface-types)
 * [Why Does NetBox Support Only Image Attachments?](#user-content-why-does-netbox-support-only-image-attachments)
@@ -41,6 +42,10 @@ In keeping with its core design philosophy of directly modeling the real world, 
 Omitting the mask from the IP address model would require us to make dangerous inferences about each IP address. For example, if you are given only the IP address 192.0.2.123, you cannot determine its network without additional information. You could look for its most-specific parent prefix: let's assume 192.0.2.0/24 has been created. But that doesn't necessarily indicate that our IP has a /24 mask. That /24 might be a smaller container used for administrative organization inside a larger parent, or there might be a more-specific /25 or /26 prefix missing from NetBox. Or it could be a loopback IP that should have a /32 mask.
 
 Treating an IP address and its subnet mask as an atomic unit ensures a much greater degree of efficiency and accuracy.
+
+# Is There a Maximum Number of Objects I can Define?
+
+NetBox does not enforce any firm caps on the number of objects of any type created in NetBox. The only real limitation is the size of the PostgreSQL database which powers NetBox, and this is very unlikely to become a concern for real-world use. Despite NetBox being in use by many thousands of organizations globally for many years, we have yet to receive any reports of users encountering problems concerning the number of objects defined.
 
 # Why Can't I Connect a Virtual Circuit to an Interface?
 
