@@ -38,5 +38,6 @@ Below are some of the more popular plugins that have been created for NetBox. Th
 * [nextbox-ui-plugin](https://github.com/iDebugAll/nextbox-ui-plugin) - A topology visualization plugin powered by the NextUI Toolkit
 * [ntmap](https://github.com/den-it/ntmap) - Network topology map using NetBox as a data source
 * [phonebox_plugin](https://github.com/iDebugAll/phonebox_plugin) - Manage telephone numbers
+* [netbox-acls](https://github.com/ryanmerolle/netbox-acls) - Manage Access Lists (Builds on the example from the NetBox Plugin Tutorial)
 
 (You can also find plugins by searching for the [netbox-plugin](https://github.com/topics/netbox-plugin) topic on GitHub.)
