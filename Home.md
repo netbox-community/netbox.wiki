@@ -6,6 +6,10 @@
 
 If you'd like to file a bug report or feature request, please search the [list of open _and_ closed issues](https://github.com/netbox-community/netbox/issues?q=is%3Aissue) to see if it has already been opened. If not, please review our [contributing guidelines](https://github.com/netbox-community/netbox/blob/master/CONTRIBUTING.md) and the list of [frequently asked questions](Frequently-Asked-Questions) before opening a new issue.
 
+## Awesome Resources
+
+Check out the [awesome-netbox](https://github.com/netbox-community/awesome-netbox) repo for all kinds of excellent NetBox resources, including plugins, integrations, training, and more!
+
 ## Getting Involved
 
 Want to help make NetBox even better? There are plenty of ways to [get involved](Getting-Involved), even if you don't know how to code. We'd love to have you!
