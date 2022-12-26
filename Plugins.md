@@ -39,5 +39,6 @@ Below are some of the more popular plugins that have been created for NetBox. Th
 * [ntmap](https://github.com/den-it/ntmap) - Network topology map using NetBox as a data source
 * [phonebox_plugin](https://github.com/iDebugAll/phonebox_plugin) - Manage telephone numbers
 * [netbox-acls](https://github.com/ryanmerolle/netbox-acls) - Manage Access Lists (Builds on the example from the NetBox Plugin Tutorial)
+* [netbox-otp-plugin](https://github.com/k1nky/netbox-otp-plugin) - The plugin provides user OTP token verification and OTP device management
 
 (You can also find plugins by searching for the [netbox-plugin](https://github.com/topics/netbox-plugin) topic on GitHub.)
