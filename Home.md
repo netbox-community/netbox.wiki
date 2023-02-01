@@ -23,6 +23,7 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 * [Simon Toft](https://github.com/kkthxbye-code)
 * [Arthur Hanson](https://github.com/arthanson)
 * [Jonathan Senecal](https://github.com/jsenecal)
+* [Daniel Anner](https://github.com/danner26)
 
 ### Community Managers
 
