@@ -45,6 +45,7 @@ For a list of plugins, please see the [Plugins page](./Plugins).
 
 ## Miscellaneous
 
+* [ntopex](https://github.com/netreplica/ntopex/) - Generate ContainerLab topologies from NetBox
 * [Demo data](https://github.com/netbox-community/netbox-demo-data)
 * [Kubernetes Helm chart](https://github.com/bootc/netbox-chart) by [@bootc](https://github.com/bootc)
 * [Load testing script](https://github.com/jjmanzer/netbox-loadtest) by [@jjmanzer](https://github.com/jjmanzer)
