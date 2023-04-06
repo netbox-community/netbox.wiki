@@ -35,8 +35,7 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 
 [[[images/sponsors/netbox_labs.png|NetBox Labs]]](https://netboxlabs.com) 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[[[images/sponsors/digitalocean.png|DigitalOcean]]](https://try.digitalocean.com/developer-cloud) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[[[images/sponsors/ns1.png|NS1]]](https://ns1.com) <br />
+[[[images/sponsors/digitalocean.png|DigitalOcean]]](https://try.digitalocean.com/developer-cloud)
 
 [[[images/sponsors/sentry.png|Sentry]]](https://sentry.io) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 [[[images/sponsors/equinix.png|Equinix Metal]]](https://metal.equinix.com)
