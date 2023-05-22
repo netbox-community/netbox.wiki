@@ -79,6 +79,10 @@ Below is a library of standard responses that can be used to save time when addr
 
 `Thank you for submitting this issue, however it appears that this topic has already been raised. Please see issue #$ISSUE for further discussion.`
 
+#### NO_RESPONSE
+
+`This issue is being closed as no further information has been provided. If you would like to revisit this topic, please first modify your original post to include all the requested detail, and then ask that the issue be reopened.`
+
 ### Feature Requests
 
 #### FR_INSUFFICIENT_DETAIL
