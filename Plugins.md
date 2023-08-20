@@ -23,6 +23,7 @@ Below are some of the more popular plugins that have been created for NetBox. Th
 * [ciscodnacnetbox](https://github.com/robertcsapo/ciscodnacnetbox) - Cisco DNA Center Integration with NetBox
 * [netbox-bgp](https://github.com/k01ek/netbox-bgp) - Document BGP objects
 * [netbox-nagios](https://github.com/hudson-trading/netbox-nagios) - Show Nagios host and service status in NetBox on the device page
+* [netbox-old-search](https://github.com/kkthxbye-code/netbox-old-search) - Brings back the old global search method
 * [netbox-paloalto](https://github.com/rodvand/netbox-paloalto) - List firewall rules associated with a NetBox object
 * [netbox-plugin-auth-saml2](https://github.com/jeremyschulman/netbox-plugin-auth-saml2) - SSO authentication using SAML2
 * [netbox-plugin-config-officer](https://github.com/artyomovs/netbox-plugin-config-officer) - Stores configuration diffs and checks templates compliance
