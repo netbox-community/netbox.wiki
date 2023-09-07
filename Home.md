@@ -20,7 +20,6 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 
 * [Jeremy Stretch](https://github.com/jeremystretch)
 * [Daniel Sheppard](https://github.com/dansheps)
-* [Simon Toft](https://github.com/kkthxbye-code)
 * [Arthur Hanson](https://github.com/arthanson)
 * [Abhimanyu Saharan](https://github.com/abhi1693)
 
