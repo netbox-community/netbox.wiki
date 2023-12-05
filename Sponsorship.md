@@ -55,15 +55,6 @@ The NetBox maintainers team reserves the right to decline sponsorship from any e
 * Poor public conduct by the organization or its employees
 * Disparagement of the project or of any of the products on which it relies
 
-# Getting Started
+# Becoming a Sponsor
 
-If you’d like to become a NetBox sponsor, please begin by completing this [sponsorship inquiry form](https://forms.gle/61zvUsuTHEfxDWPAA). We’d love to know what drew you to the project, and what avenue of sponsorship you’re interested in.
-
-Accepted sponsors will be asked to supply the following items for publishing:
-
-* Full company name (exactly as you’d like it written)
-* Company logo with white or transparent background (SVG or 200x200px PNG)
-* Desired URL for linking
-* A brief description of your organization
-
-We look forward to hearing from you!
+Thank you for your interest, but we are not currently accepting applications from new sponsors. This page will be updated if that changes.
