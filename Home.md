@@ -1,6 +1,6 @@
 ## Getting Help with NetBox
 
-* [Official Documentation](http://docs.netbox.dev/en/stable/) - Hosted by ReadTheDocs; always a good place to start!
+* [Official Documentation](https://docs.netbox.dev/en/stable/) - Hosted by ReadTheDocs; always a good place to start!
 * [GitHub Discussions](https://github.com/netbox-community/netbox/discussions) - Discussion forum hosted by GitHub; ideal for Q&A and other structured discussions
 * [Slack](https://join.slack.com/t/netdev-community/shared_invite/zt-mtts8g0n-Sm6Wutn62q_M4OdsaIycrQ) - Real-time chat hosted by the NetDev Community; best for unstructured discussion or just hanging out
 
