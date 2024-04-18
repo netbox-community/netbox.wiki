@@ -15,6 +15,10 @@ Anyone is free and welcome to develop a plugin for NetBox. This can be a project
 
 Please note that each plugin is its own project and maintained by its respective owner(s). The NetBox core team cannot provide assistance with plugin-specific issues. If you run into a problem installing or using a plugin, please consult the plugin's documentation to determine where to ask for help. (Generally, users will be advised to submit an issue to the plugin's repository on GitHub or elsewhere.)
 
+#### NetBox Labs Plugin Certification Program
+
+Plugin maintainers may apply to have their plugins certified by NetBox Labs through the [[Plugin Certification Program|Plugin-Certification-Program]].
+
 ## Plugins List
 
 Below are some of the more popular plugins that have been created for NetBox. This list of course is always growing, so feel free to suggest additions.
