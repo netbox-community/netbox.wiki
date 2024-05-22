@@ -10,8 +10,6 @@ This page serves to define the official policy for opening and processing GitHub
 
 # Issue Triage Flowchart
 
-## Initial Intake
-
 [[images/issue_triage_flowchart.png]]
 
 # Canned Responses
