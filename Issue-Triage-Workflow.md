@@ -81,7 +81,7 @@ Here are some rough guidelines for assigning bug prioritization:
 * Severely impacts the functionality of the app in core features that would effect most users of the app
 
 **Medium Severity:**
-* The bug isn't severely impacting the overall usability of the program.
+* The bug while can be easily encountered, isn't severely impacting the overall usability of the program.
 * -or- has an easy work-around or is in a non-critical part of the app'
 
 **Low Priority:**
