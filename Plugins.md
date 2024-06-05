@@ -21,7 +21,7 @@ Plugin maintainers may apply to have their plugins certified by NetBox Labs thro
 
 ## Plugins Catalog
 
-Some of the more popular plugins that have been created for NetBox are collected in the [NetBox Plugins Catalog]()https://netboxlabs.com/netbox-plugins/. This list of course is always growing, so feel free to suggest additions. You can contact the plugin catalog team [via email](plugincatalog@netboxlabs.com).
+Some of the more popular plugins that have been created for NetBox are collected in the [NetBox Plugins Catalog](https://netboxlabs.com/netbox-plugins/). This list of course is always growing, so feel free to suggest additions. You can contact the plugin catalog team [via email](plugincatalog@netboxlabs.com).
 
 ## Plugin Ideas Board and Bounty Program
 
