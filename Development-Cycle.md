@@ -72,7 +72,7 @@ flowchart TD
     C -->|Yes| D{🤔
     Achievable
     in 1 Cycle?}
-    B -->|No| E{🤔
+    C -->|No| E{🤔
     Still a Fit
     for Milestone?}
     E -->|Yes| H[🏁
