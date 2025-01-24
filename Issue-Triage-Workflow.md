@@ -6,7 +6,7 @@ This page serves to define the official policy for opening and processing GitHub
 * All new issues **must** adhere to one of the [provided templates](https://github.com/netbox-community/netbox/issues/new/choose).
 * The issue author recognizes his or her obligation to respond in a timely manner to any clarifying questions or requests.
 * Issues that are left with undecided next steps for a period of time are automatically marked as stale, and eventually closed if not updated.
-* Closed issues with no further activity will be locked after 90 days. ([Why we do this](https://www.henryzoo.com/an-issue-with-issues/))
+* Closed issues with no further activity will be locked after 90 days. ([Why we do this](https://www.henryzoo.com/issues))
 
 # Issue Triage Flowchart
 
