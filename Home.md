@@ -22,3 +22,4 @@ Want to help make NetBox even better? There are plenty of ways to [get involved]
 * [Daniel Sheppard](https://github.com/dansheps)
 * [Arthur Hanson](https://github.com/arthanson)
 * [Brian Tiemann](https://github.com/bctiemann)
+* [Jason Novinger](https://github.com/jnovinger)
