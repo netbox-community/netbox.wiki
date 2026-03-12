@@ -13,13 +13,3 @@ Check out the [awesome-netbox](https://github.com/netbox-community/awesome-netbo
 ## Getting Involved
 
 Want to help make NetBox even better? There are plenty of ways to [get involved](Getting-Involved), even if you don't know how to code. We'd love to have you!
-
-## NetBox Team
-
-### Maintainers
-
-* [Jeremy Stretch](https://github.com/jeremystretch)
-* [Daniel Sheppard](https://github.com/dansheps)
-* [Arthur Hanson](https://github.com/arthanson)
-* [Brian Tiemann](https://github.com/bctiemann)
-* [Jason Novinger](https://github.com/jnovinger)
